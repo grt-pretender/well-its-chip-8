@@ -1,5 +1,5 @@
 # well-its-chip-8
-My version of CHIP-8 emulator / interpreter in Rust: work in progress
+My version of CHIP-8 emulator / interpreter in C++: work in progress
 
 # available IDE for testing 
 - github: https://github.com/JohnEarnest/Octo
